@@ -1,0 +1,7 @@
+logs/
+*.log
+
+cpu_state.txt
+cron_file.txt
+disk_state.txt
+last_line.txt
